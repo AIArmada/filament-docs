@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace AIArmada\FilamentDocs\Rendering;
+namespace AIArmada\FilamentDocs\Drivers;
 
 use AIArmada\Docs\Support\DocRichContentStorage;
 use Carbon\CarbonImmutable;
@@ -71,6 +71,5 @@ final class DocsRichContentFileAttachmentProvider implements FileAttachmentProvi
     /**
      * @param  array<mixed>  $exceptIds
      */
-    /** @phpstan-ignore-next-line interface contract, cleanup handled by Filament field lifecycle */
     public function cleanUpFileAttachments(array $exceptIds): void {}
 }
